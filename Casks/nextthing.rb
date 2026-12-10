@@ -1,6 +1,6 @@
 cask "nextthing" do
-  version "2.3.0"
-  sha256 "f0be826b7b4444bd56ff1d20ecab4b90269f16569e396c7082b8abfd9b3ad7eb"
+  version "2.4.0"
+  sha256 "80517e5cfb70748c73a1bb3f593da4c4476287d81edfdb9062e0768c5884d0ca"
 
   url "https://github.com/dmit4mit/nextthing-downloads/releases/download/v#{version}/NextThing-#{version}.dmg"
   name "NextThing"
